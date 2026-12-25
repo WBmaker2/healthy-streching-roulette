@@ -12,7 +12,7 @@
 
 ## Current Context
 
-- Project path: `/Users/kimhongnyeon/Dev/codex/healthy-stretching-roulette`
+- Project path: `~/Dev/codex/healthy-stretching-roulette`
 - Current state: empty directory, not yet a Git repository.
 - User instruction: use respectful Korean (`존대말`) in user-facing communication and UI copy.
 - Product context: elementary school morning activity, recess, or short movement break for grades 1-6.
